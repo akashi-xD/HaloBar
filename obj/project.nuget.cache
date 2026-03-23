@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9xaFQIOodig=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\n1ksun\\pet_projects\\HaloBar-v1\\HaloBar\\HaloBar.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\n1ksun\\.nuget\\packages\\microsoft.windows.sdk.net.ref\\10.0.19041.57\\microsoft.windows.sdk.net.ref.10.0.19041.57.nupkg.sha512"
+  ],
+  "logs": []
+}

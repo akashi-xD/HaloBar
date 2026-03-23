@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "Explorer",
+    "Path": "C:\\Windows\\explorer.exe",
+    "ProcessName": "explorer",
+    "IconPath": ""
+  },
+  {
+    "Name": "Notepad",
+    "Path": "C:\\Windows\\System32\\notepad.exe",
+    "ProcessName": "notepad",
+    "IconPath": ""
+  },
+  {
+    "Name": "Paint",
+    "Path": "C:\\Windows\\System32\\mspaint.exe",
+    "ProcessName": "mspaint",
+    "IconPath": ""
+  }
+]
